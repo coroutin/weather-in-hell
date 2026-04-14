@@ -2,8 +2,8 @@
 #include <string>
 #include "Weather.h"
 
-class Service {
+class service {
 public:
-    virtual Weather getWeather(std::string s) = 0;
-    virtual ~Service() {}
+    virtual weather get_weather(std::string s) = 0;
+    virtual ~service() {}
 };
