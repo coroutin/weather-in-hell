@@ -7,8 +7,8 @@ public:
     double lon;
     double lat;
     double temperature;
-    std::string weather;
-    double windSpeed;
+    std::string weather_str;
+    double wind_speed;
     int clouds;
 
     weather(std::string city,
@@ -16,13 +16,13 @@ public:
             double lat,
             double temperature,
             std::string weather,
-            double windSpeed,
+            double wind_speed,
             int clouds) :
             city(city),
             lon(lon),
             lat(lat),
             temperature(temperature),
-            weather(weather),
-            windSpeed(windSpeed),
+            weather_str(weather),
+            wind_speed(wind_speed),
             clouds(clouds) {}
 };

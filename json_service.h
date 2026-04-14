@@ -1,16 +1,12 @@
-//
-// Created by Artyom Yukhnyov on 14.04.2026.
-//
+#pragma once
+#include "service.h"
+#include <nlohmann/json.hpp>
 
-#ifndef WEATHERINHELL_JSON_SERVICE_H
-#define WEATHERINHELL_JSON_SERVICE_H
+using nlohmann::json;
 
-
-
-class json_service {
-
+class json_service :public service
+{
+public:
+    virtual weather get_weather(std::string s) override;
+    virtual ~json_service() {};
 };
-
-
-
-#endif //WEATHERINHELL_JSON_SERVICE_H
